@@ -1,8 +1,8 @@
-package seunomeaqui.modeloprojetofinal.users.services.UserMapper;
+package joaovitor.modeloprojetofinal.users.services.UserMapper;
 
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.entities.User;
+import joaovitor.modeloprojetofinal.users.dto.UserCreateDTO;
+import joaovitor.modeloprojetofinal.users.dto.UserResponseDTO;
+import joaovitor.modeloprojetofinal.users.entities.User;
 
 public class UserMapper {
 

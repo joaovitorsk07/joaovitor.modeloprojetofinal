@@ -1,16 +1,16 @@
-package seunomeaqui.modeloprojetofinal.users.controller;
+package joaovitor.modeloprojetofinal.users.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import seunomeaqui.modeloprojetofinal.users.dto.UserCreateDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserResponseDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateNameDTO;
-import seunomeaqui.modeloprojetofinal.users.services.UserCreateService;
-import seunomeaqui.modeloprojetofinal.users.services.UserDeleteService;
-import seunomeaqui.modeloprojetofinal.users.services.UserQueryService;
-import seunomeaqui.modeloprojetofinal.users.services.UserUpdateService;
+import joaovitor.modeloprojetofinal.users.dto.UserCreateDTO;
+import joaovitor.modeloprojetofinal.users.dto.UserResponseDTO;
+import joaovitor.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
+import joaovitor.modeloprojetofinal.users.dto.UserUpdateNameDTO;
+import joaovitor.modeloprojetofinal.users.services.UserCreateService;
+import joaovitor.modeloprojetofinal.users.services.UserDeleteService;
+import joaovitor.modeloprojetofinal.users.services.UserQueryService;
+import joaovitor.modeloprojetofinal.users.services.UserUpdateService;
 
 import java.util.List;
 
